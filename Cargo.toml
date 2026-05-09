@@ -1,0 +1,8 @@
+[package]
+name = "sw-tir"
+version = "0.1.0"
+edition = "2024"
+description = "Target-Independent Representation: SSA IR with block parameters, frontends emit, codegens consume"
+license = "MIT"
+
+[dependencies]
