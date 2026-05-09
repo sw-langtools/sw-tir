@@ -29,7 +29,8 @@ fn builder_fresh_ids_are_unique() {
 
 #[test]
 fn parser_returns_not_implemented() {
-    assert_eq!(parse_module("anything"), Err(ParseError::NotImplemented));
+    let result = parse_module("anything");
+    assert!(matches!(result, Err(ParseError::NotImplemented)));
 }
 
 #[test]
